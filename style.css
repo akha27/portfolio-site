@@ -3,7 +3,56 @@ body {
   background-color: #f3f6f9;
   margin: 0;
 }
-section {
+#top{
+  max-width: 500px;
+  margin: 60px auto;
+  background: white;
+  padding: 24px;
+  border-radius: 6px;
+}
+#areas{
+  max-width: 500px;
+  margin: 60px auto;
+  background: white;
+  padding: 24px;
+  border-radius: 6px;
+}
+#bio{
+  max-width: 500px;
+  margin: 60px auto;
+  background: white;
+  padding: 24px;
+  border-radius: 6px;
+}
+#play1{
+  max-width: 500px;
+  margin: 60px auto;
+  background: white;
+  padding: 24px;
+  border-radius: 6px;
+}
+#play2{
+  max-width: 500px;
+  margin: 60px auto;
+  background: white;
+  padding: 24px;
+  border-radius: 6px;
+}
+#done{
+  max-width: 500px;
+  margin: 60px auto;
+  background: white;
+  padding: 24px;
+  border-radius: 6px;
+}
+#learn{
+  max-width: 500px;
+  margin: 60px auto;
+  background: white;
+  padding: 24px;
+  border-radius: 6px;
+}
+#contact{
   max-width: 500px;
   margin: 60px auto;
   background: white;
