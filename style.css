@@ -67,10 +67,10 @@ ul{
   border-radius: 6px;
 }
 #contact{
-  max-width: 800px;
+  max-width: 200px;
   margin: 20px auto;
-  background: white;
-  padding: 20px;
+  background: beige;
+  padding: 10px;
   border-radius: 6px;
 }
 h1 {
