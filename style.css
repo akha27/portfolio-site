@@ -20,9 +20,9 @@ p{
 ul{
   max-width: 500px;
   margin: 6px auto;
-  background: white;
-  padding: 20px;
-  border-radius: 6px;
+  background: auto;
+  padding: 0px;
+  border-radius: 1px;
 }
 #areas{
   max-width: 800px;
@@ -67,7 +67,7 @@ ul{
   border-radius: 6px;
 }
 #contact{
-  max-width: 200px;
+  max-width: 300px;
   margin: 20px auto;
   background: beige;
   padding: 10px;
