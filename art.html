@@ -1,8 +1,35 @@
 <!DOCTYPE html>
 <html>
+  <style>
+div.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+
+div.gallery-item {
+  margin: 5px;
+  border: 1px solid #ccc;
+  width: 180px;
+}
+
+div.gallery-item:hover {
+  border: 1px solid #777;
+}
+
+div.gallery-item img {
+  width: 100%;
+  height: auto;
+}
+
+div.gallery-item div.desc {
+  padding: 15px;
+  text-align: center;
+}
+</style>
   <body style="background-color:mintcream;">
   <link rel="stylesheet" href="style.css" type="text/css">
-    
+
     <section id = "intro">
     <p>I've always been a crafter, and I love anything childlike, playful and experimental.</p>
     <p>Over the years I've dabbled in a lot of different mediums, and I'm always thinking about how different mediums can be combined. For example, paper and fabric aren't really so different once you get started with them..</p>
@@ -38,7 +65,53 @@
     </ul>
     </section>
 
-    <p>Check back here later for pictures of past projects!</p>
+    <p>Photo gallery:</p>
+    <div class="gallery">
+
+<div class="gallery-item">
+  <a target="_blank" href="cat.jpg">
+    <img src="cat.jpg" alt="Drypoint cat with flowers 2025" width="600" height="400">
+  </a>
+  <div class="desc">Drypoint plate for a cat print I did last year!</div>
+</div>
+
+<div class="gallery-item">
+  <a target="_blank" href="cyano1.jpg">
+    <img src="cyano1.jpg" alt="Cyanotype flowers 26" width="600" height="400">
+  </a>
+  <div class="desc">Cyanotype on fabric prints of my design from a workshop I did June 26!</div>
+</div>
+
+<div class="gallery-item">
+  <a target="_blank" href="cyano2.jpg">
+    <img src="cyano2.jpg" alt="Cyanotype flowers 26" width="600" height="400">
+  </a>
+  <div class="desc">Cyanotype on fabric prints from the same workshop</div>
+</div>
+
+<div class="gallery-item">
+  <a target="_blank" href="guy.jpg">
+    <img src="guy.jpg" alt="Ink on paper monotype" width="600" height="400">
+  </a>
+  <div class="desc">Ink on paper monotype #3</div>
+</div>
+
+<div class="gallery-item">
+  <a target="_blank" href="horse.jpg">
+    <img src="horse.jpg" alt="Ink on paper monotype" width="600" height="400">
+  </a>
+  <div class="desc">Ink on paper monotype #5</div>
+</div>
+
+  <div class="gallery-item">
+  <a target="_blank" href="ship.jpg">
+    <img src="ship.jpg" alt="Ink on paper monotype" width="600" height="400">
+  </a>
+  <div class="desc">Ink on paper monotype #2</div>
+</div>
+
+</div>
+
       
   </body>
 </html>
