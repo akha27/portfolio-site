@@ -4,13 +4,12 @@ body {
   margin: 0;
   background-color: mintcream;
   animation-name: myAnimation;
-  animation-duration: 4s;
+  animation-duration: 45s;
   animation-iteration-count: infinite;
 }
 @keyframes myAnimation {
   0% {background-color: mintcream;}
-  25% {background-color: seagreen;}
-  50% {background-color: slateblue;}
+  25% {background-color: mediumseagreen;}
   75% {background-color: lightgreen;}
   100% {background-color: mintcream;}
 }
@@ -33,7 +32,7 @@ ul{
   margin: 6px auto;
   background: auto;
   padding: 0px;
-  border-radius: 1px;
+  border-radius: 8px;
 }
 #areas{
   max-width: 800px;
@@ -80,7 +79,7 @@ ul{
 #contact{
   max-width: 500px;
   margin: 60px auto;
-  background: slateblue;
+  background: mediumseagreen;
   padding: 10px;
   border-radius: 6px;
 }
